@@ -1,191 +1,100 @@
-<h1 align="center">Hi 👋, I'm Ahmed Badawy</h1>
-
-<h3 align="center">
-Data Engineer | Python • SQL • ETL • Data Pipelines
-</h3>
-
-<p align="center">
-📍 Cairo / Giza, Egypt 🇪🇬 <br/>
-Computer Science Student — Benha University <br/>
-Focused on Data Engineering, Data Pipelines, Databases, and AI-powered applications.
-</p>
+<!--
+  Ahmed Badawy - GitHub profile
+  Everything here is hand-built SVG: no hosted assets, no external animation libraries.
+  Source of truth for copy, skills and projects: https://ahmed-badawy-portfolio.vercel.app/
+-->
 
 <p align="center">
-  <a href="https://ahmed-badawy-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/ahmed-badawy-45060431b">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:ahmedbadawix77x@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img src="assets/hero-light.svg" alt="Ahmed Badawy - Data Engineer, Data Platform and Pipeline Architect" width="100%">
+  </picture>
 </p>
+
+<table>
+<tr>
+<td width="46%" valign="top">
+  <img src="assets/ahmed-pixel.svg" alt="Pixel portrait of Ahmed Badawy" width="100%">
+</td>
+<td valign="top">
+
+### Data engineer who ships the platform, not the slide deck
+
+I build data systems end to end: pull from streams, databases and files, transform with orchestrated jobs, load into a layered lakehouse, then hand back gold tables people can actually read.
+
+Third-year **Computer &amp; Special Education** student at **Benha University**. **Team Leader** on the DEPI Microsoft Data Engineering track and **#1 performer across all tracks** last season. I also teach computing to special-needs students, which is where the habit of explaining hard things simply comes from.
+
+**Based in** Cairo, Egypt &nbsp;·&nbsp; **Open to** data engineering roles and freelance work
+
+</td>
+</tr>
+</table>
 
 <p align="center">
-<b>Data Engineering • Python • SQL • AI • Team Leadership</b>
-</p>
-
-<p align="center">
-Building practical data pipelines, working with relational databases, and exploring modern AI applications.
-</p>
-
-<img align="right" width="340" src="https://media1.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
-
-<br/>
-
-## ⚡ Quick Overview
-
-- 🎓 **Education:** Computer Science Student, Benha University — Expected 2028
-- 📊 **Primary Focus:** Data Engineering and Data Pipelines
-- 🐍 **Programming:** Python, SQL
-- 🗄️ **Databases:** PostgreSQL, MySQL
-- 🔄 **Data Engineering:** ETL, Data Cleaning, Transformation, Data Warehousing, Data Lakes
-- 📈 **Data Analysis:** Pandas, Exploratory Data Analysis
-- ☁️ **Current Training:** Microsoft Data Engineer Track — Digital Egypt Pioneers Initiative (DEPI)
-- 🧑‍💼 **Leadership:** Team Leader in the DEPI program based on performance
-- 🤖 **AI:** Exploring Generative AI, RAG, Prompt Engineering, and AI-powered applications
-- 🛠️ **Systems & Tools:** Linux, Git, GitHub, PowerShell
-- 👨‍💻 Building practical projects and documenting my learning through GitHub
-
-<br/>
-
-## 🚀 Technical Skills
-
-### 📊 Data Engineering
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/ETL-008080?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Data_Pipelines-008080?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data_Warehousing-4A154B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Data_Lakes-2F80ED?style=for-the-badge" />
-</p>
-
-### 🗄️ Databases
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-### 🤖 AI & Generative AI
-
-<p>
-  <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-6B46C1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Applications-111827?style=for-the-badge" />
-</p>
-
-### 🌐 Backend & APIs
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge" />
-</p>
-
-### 💻 Web Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
-
-### 🛠️ Tools & Systems
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
-
-<br/>
-
-## 📌 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| 🗄️ **Data Engineering Projects** | Data cleaning, transformation, analysis, ETL workflows, and relational data processing | Python, Pandas, SQL, PostgreSQL |
-| 🤖 **Nway AI Assistant** | Knowledge-grounded academic AI assistant designed to answer questions using a structured knowledge base | AI, RAG, APIs |
-| 🎓 **Faculty Digital Portal** | Digital platform bringing together academic information, department resources, and student services | React, TypeScript, Database |
-| ⚙️ **PowerShell Automation Engine** | Automation scripts for environment setup, diagnostics, and system maintenance | PowerShell |
-| 💼 **Personal Portfolio** | Interactive portfolio showcasing projects, technical skills, and development work | React, TypeScript, Tailwind |
-
-<br/>
-
-## 📚 Currently Learning
-
-### Data Engineering
-
-- Advanced SQL
-- ETL / ELT Pipelines
-- Data Transformation
-- Data Warehousing
-- Data Lakes
-- Batch Processing
-- Real-Time Processing
-- Cloud Data Platforms
-
-### AI & Generative AI
-
-- Large Language Models
-- Retrieval-Augmented Generation (RAG)
-- Prompt Engineering
-- AI-powered Applications
-- LLM-based workflows
-
-<br/>
-
-## 🧑‍💼 Leadership & Community
-
-- 🧭 **Team Leader — Microsoft Data Engineer Track, DEPI**
-- 🤝 **HR Team Member — Google Developer Groups (GDG) Benha**
-- 🎫 Attended **Google DevFest** in 2024 and 2025
-- 🏆 Selected for leadership responsibilities within the DEPI program based on performance
-
-<br/>
-
-## 📜 Certifications
-
-- **Digital Egypt Pioneers Initiative (DEPI)** — Microsoft Data Engineer Track
-- **DEPI Team Leader Certificate**
-- **Back-End Development** — Google Developer Groups (GDG)
-- **React Development** — IEEE
-- **Human Resources** — Google
-
-<br/>
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedbadawix77x-gif&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=1800" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedbadawix77x-gif&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" />
+  <a href="https://ahmed-badawy-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-8A5A2B?style=for-the-badge&labelColor=1E1710" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/ahmed-badawy-45060431b"><img src="https://img.shields.io/badge/LinkedIn-Connect-8A5A2B?style=for-the-badge&labelColor=1E1710&logo=linkedin&logoColor=F1C272" alt="LinkedIn"></a>
+  <a href="mailto:ahmedbadawix77x@gmail.com"><img src="https://img.shields.io/badge/Email-Write_to_me-8A5A2B?style=for-the-badge&labelColor=1E1710&logo=gmail&logoColor=F1C272" alt="Email"></a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ahmedbadawix77x-gif&theme=tokyonight&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/pipeline-light.svg">
+    <img src="assets/pipeline-light.svg" alt="Extract, transform, load pipeline" width="100%">
+  </picture>
 </p>
 
-<br/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+    <img src="assets/stack-light.svg" alt="Tools and software I work with" width="100%">
+  </picture>
+</p>
 
-## 📫 Connect With Me
+## Projects
 
-- 🌐 **Portfolio:** [ahmed-badawy-portfolio.vercel.app](https://ahmed-badawy-portfolio.vercel.app/)
-- 💼 **LinkedIn:** [linkedin.com/in/ahmed-badawy-45060431b](https://www.linkedin.com/in/ahmed-badawy-45060431b)
-- 📧 **Email:** [ahmedbadawix77x@gmail.com](mailto:ahmedbadawix77x@gmail.com)
+What I actually built, newest first. Every repo is public, and every live link is up.
 
-<br/>
+| Project | What it does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[EFIDP](https://github.com/ahmedbadawix77x-gif/EFIDP)**<br/><sub>Egypt Financial Intelligence Data Platform</sub> | Enterprise Data Lakehouse & Financial Analytics Platform | Python · Kafka · PostgreSQL · Airflow · MinIO/S3 · Docker | [repo](https://github.com/ahmedbadawix77x-gif/EFIDP) |
+| **[GPU Dataset Analysis](https://github.com/ahmedbadawix77x-gif/Data-engineering-projects)** | Python, Pandas & EDA — DEPI Microsoft Data Engineer Track | Python · Pandas · NumPy · Matplotlib · EDA | [repo](https://github.com/ahmedbadawix77x-gif/Data-engineering-projects) |
+| **[Faculty of Specific Education Website](https://github.com/ahmedbadawix77x-gif/Faculty-of-Specific-Education)** | Graduation Project — Rated Excellent by University President & 15+ Dept Heads | React · TypeScript · Tailwind · Vite | [repo](https://github.com/ahmedbadawix77x-gif/Faculty-of-Specific-Education) · [live](https://faculty-of-specific-education.vercel.app/) |
+| **[Brazely](https://github.com/ahmedbadawix77x-gif/Brazely-luxury-Syrian-restaurant-website)**<br/><sub>Syrian & Middle Eastern Fine Dining</sub> | Luxury Restaurant Brand Website | HTML · CSS · JavaScript | [repo](https://github.com/ahmedbadawix77x-gif/Brazely-luxury-Syrian-restaurant-website) · [live](https://ahmedbadawix77x-gif.github.io/Brazely-luxury-Syrian-restaurant-website/) |
+| **[ShopFlow API](https://github.com/ahmedbadawix77x-gif/shopflow-api)** | Production-style e-commerce REST API | Python · FastAPI · SQLAlchemy 2 · PostgreSQL · JWT · Pytest | [repo](https://github.com/ahmedbadawix77x-gif/shopflow-api) |
+| **[Shopery](https://github.com/ahmedbadawix77x-gif/Shopery)**<br/><sub>Organic Food Store</sub> | Modern responsive e-commerce storefront | React · TypeScript · Vite · Tailwind · shadcn/ui | [repo](https://github.com/ahmedbadawix77x-gif/Shopery) · [live](https://shopery-organic-store.vercel.app) |
+
+**Also built**
+
+| Project | What it does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[مَحَلّ البسبوسة الذهبية](https://github.com/ahmedbadawix77x-gif/Basbosa)** | أشهى الحلويات الشرقية — Oriental Sweets Shop | HTML · CSS · JavaScript · Arabic RTL | [repo](https://github.com/ahmedbadawix77x-gif/Basbosa) · [live](https://ahmedbadawix77x-gif.github.io/Basbosa/) |
+| **[Bonduk](https://github.com/ahmedbadawix77x-gif/bondok-portfolio7)**<br/><sub>Premium Graphic Designer Portfolio</sub> | Branding Specialist Personal Portfolio | HTML · CSS · JavaScript | [repo](https://github.com/ahmedbadawix77x-gif/bondok-portfolio7) · [live](https://ahmedbadawix77x-gif.github.io/bondok-portfolio7/) |
+| **[Petals & Blooms](https://github.com/ahmedbadawix77x-gif/Flower-Shop)**<br/><sub>Flower Gallery</sub> | Exquisite Floral Shop Web Experience | HTML · CSS · JavaScript | [repo](https://github.com/ahmedbadawix77x-gif/Flower-Shop) · [live](https://ahmedbadawix77x-gif.github.io/Flower-Shop/) |
+| **[Zeyad Haitham](https://github.com/ahmedbadawix77x-gif/Zeyad-Haitham-portfolio)**<br/><sub>Sales Portfolio</sub> | Professional portfolio for a sales and business-development student | React · TypeScript · Vite · Tailwind | [repo](https://github.com/ahmedbadawix77x-gif/Zeyad-Haitham-portfolio) · [live](https://zeyad-haitham-portfolio.vercel.app) |
+| **[CampusMind](https://github.com/ahmedbadawix77x-gif/AI_Agent_For_College)**<br/><sub>AI Academic Advisor</sub> | AI assistant that answers college and academic questions | React · TypeScript · Gemini API | [repo](https://github.com/ahmedbadawix77x-gif/AI_Agent_For_College) |
+| **[Django Event Planner](https://github.com/ahmedbadawix77x-gif/Assignments)** | Event management web app with Django | Python · Django · SQLite | [repo](https://github.com/ahmedbadawix77x-gif/Assignments) |
+| **[GDG C++ Grade Calculator](https://github.com/ahmedbadawix77x-gif/GDG)** | Console program with input validation | C++ | [repo](https://github.com/ahmedbadawix77x-gif/GDG) |
+| **[Computer Course Learning Hub](https://github.com/ahmedbadawix77x-gif/Dr.mostafa)** | Arabic multi-page educational website | HTML · CSS · Arabic RTL | [repo](https://github.com/ahmedbadawix77x-gif/Dr.mostafa) · [live](https://computer-course-learning-hub.vercel.app) |
+| **[Computer Components Course Site](https://github.com/ahmedbadawix77x-gif/computer-components-website)** | Arabic educational site with audio and video lesson | HTML · CSS · Arabic RTL | [repo](https://github.com/ahmedbadawix77x-gif/computer-components-website) · [live](https://computer-components-course-site.vercel.app) |
+| **[LAN Design Beginner Guide](https://github.com/ahmedbadawix77x-gif/mostafa3)** | Arabic guide to designing a local network | HTML · CSS | [repo](https://github.com/ahmedbadawix77x-gif/mostafa3) · [live](https://lan-design-beginner-guide.vercel.app) |
+| **[Packet Tracer Network Design Guide](https://github.com/ahmedbadawix77x-gif/task-3)** | Floor-by-floor Cisco Packet Tracer tutorial in Arabic | HTML · CSS · Cisco Packet Tracer | [repo](https://github.com/ahmedbadawix77x-gif/task-3) · [live](https://packet-tracer-network-guide.vercel.app) |
+
+## How I work
+
+- **Layered by default.** Bronze, silver, gold. Raw stays raw, cleaned stays traceable, and only the gold layer is allowed to be pretty.
+- **Tested and containerized.** Pydantic contracts at the edges, pytest underneath, Docker compose so a fresh clone runs the same way mine does.
+- **Documented for the next person.** Every repo carries a README that explains the run steps, not just the architecture diagram.
+- **Small steps, real users.** Most of what I build starts as a real request from a real person: a classmate, a client, a shop, a teacher.
+
+## Currently
+
+- Deep in **EFIDP**, an Egypt Financial Intelligence data platform: Kafka ingestion, Airflow orchestration, PostgreSQL star schema.
+- Studying **autism diagnosis and assessment** as part of my special-education degree, alongside data engineering.
+- Learning in public, one commit at a time.
 
 <p align="center">
-<i>Building practical data solutions with Python, SQL, and modern data engineering tools.</i>
+  <sub>Built with SVG, animated with SMIL, no JavaScript and no hosting. It looks the same on GitHub's dark and light themes.</sub>
 </p>
