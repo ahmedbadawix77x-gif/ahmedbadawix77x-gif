@@ -32,9 +32,9 @@ Third-year **Computer &amp; Special Education** student at **Benha University**.
 </table>
 
 <p align="center">
-  <a href="https://ahmed-badawy-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-8A5A2B?style=for-the-badge&labelColor=1E1710" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/ahmed-badawy-45060431b"><img src="https://img.shields.io/badge/LinkedIn-Connect-8A5A2B?style=for-the-badge&labelColor=1E1710&logo=linkedin&logoColor=F1C272" alt="LinkedIn"></a>
-  <a href="mailto:ahmedbadawix77x@gmail.com"><img src="https://img.shields.io/badge/Email-Write_to_me-8A5A2B?style=for-the-badge&labelColor=1E1710&logo=gmail&logoColor=F1C272" alt="Email"></a>
+  <a href="https://ahmed-badawy-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8A5A2B?style=for-the-badge&logo=vercel&logoColor=F1C272" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/ahmed-badawy-45060431b"><img src="https://img.shields.io/badge/LinkedIn-8A5A2B?style=for-the-badge&logo=linkedin&logoColor=F1C272" alt="LinkedIn"></a>
+  <a href="mailto:ahmedbadawix77x@gmail.com"><img src="https://img.shields.io/badge/Email-8A5A2B?style=for-the-badge&logo=gmail&logoColor=F1C272" alt="Email"></a>
 </p>
 
 <p align="center">
