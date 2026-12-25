@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td width="46%" valign="top">
-  <img src='assets/ahmed-badawy-photo.jpg' alt='Ahmed Badawy' width='100%'>
+  <img src='assets/ahmed-badawy-photo.png' alt='Ahmed Badawy' width='100%'>
 </td>
 <td valign="top">
 
