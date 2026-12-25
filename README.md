@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td width="46%" valign="top">
-  <img src='assets/ahmed-badawy-photo.jpg' alt='Man wearing sunglasses and holding a cigar' width='100%'>
+  <img src='assets/ahmed-badawy-photo.jpg' alt='Ahmed Badawy' width='100%'>
 </td>
 <td valign="top">
 
@@ -32,9 +32,9 @@ Third-year **Computer &amp; Special Education** student at **Benha University**.
 </table>
 
 <p align="center">
-  <a href="https://ahmed-badawy-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8A5A2B?style=for-the-badge&logo=vercel&logoColor=F1C272" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/ahmed-badawy-45060431b"><img src="https://img.shields.io/badge/LinkedIn-8A5A2B?style=for-the-badge&logo=linkedin&logoColor=F1C272" alt="LinkedIn"></a>
-  <a href="mailto:ahmedbadawix77x@gmail.com"><img src="https://img.shields.io/badge/Email-8A5A2B?style=for-the-badge&logo=gmail&logoColor=F1C272" alt="Email"></a>
+  <a href="https://ahmed-badawy-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/ahmed-badawy-45060431b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn"></a>
+  <a href="mailto:ahmedbadawix77x@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"></a>
 </p>
 
 <p align="center">
@@ -47,9 +47,9 @@ Third-year **Computer &amp; Special Education** student at **Benha University**.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-    <img src="assets/stack-light.svg" alt="Tools and software I work with" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/tools-light.svg">
+    <img src="assets/tools-light.svg" alt="Tools and software I work with: Airflow, Spark, Kafka, PostgreSQL, SQL, MinIO, Docker, Pandas, Python, C++, React, TypeScript, FastAPI, Django, Git, GitHub, VS Code, Windows, Excel, Canva, Premiere Pro, Arduino, Tinkercad" width="100%">
   </picture>
 </p>
 
