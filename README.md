@@ -6,9 +6,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-light.svg" alt="Ahmed Badawy - Data Engineer, Data Platform and Pipeline Architect" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=2">
+    <img src="assets/hero-light.svg?v=2" alt="Ahmed Badawy - Data Engineer, Data Platform and Pipeline Architect" width="100%">
   </picture>
 </p>
 
@@ -39,9 +39,9 @@ Third-year **Computer &amp; Special Education** student at **Benha University**.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/pipeline-light.svg">
-    <img src="assets/pipeline-light.svg" alt="Extract, transform, load pipeline" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="assets/pipeline-light.svg?v=2">
+    <img src="assets/pipeline-light.svg?v=2" alt="Extract, transform, load pipeline" width="100%">
   </picture>
 </p>
 
